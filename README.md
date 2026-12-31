@@ -91,7 +91,7 @@ The checksum starts at `0xAA`; for each byte it XORs the byte in, rotates left b
 - The IMU SPI clock is requested at 80 MHz and ends up above the ICM-42688-P's 24 MHz limit. It should be lowered.
 - Page writes assume the flash has finished programming the previous page; there is no busy check between pages.
 - No PC-side dump/decoder tool is included in this repository.
-- No unit tests. CI only checks that the firmware builds.
+- No unit tests or CI yet.
 
 ## Third-party code
 
